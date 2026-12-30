@@ -6,13 +6,18 @@
   "private": true,
   "dependencies": {},
   "devDependencies": {
-    "@nx/js": "22.0.4",
-    "@swc-node/register": "~1.9.1",
-    "@swc/core": "~1.5.7",
-    "@swc/helpers": "~0.5.11",
-    "nx": "22.0.4",
+    "@nx/js": "24.1.1",
+    "@swc-node/register": "~1.11.1",
+    "@swc/core": "~1.15.8",
+    "@swc/helpers": "~0.5.18",
+    "nx": "24.1.1",
     "prettier": "^2.6.2",
     "tslib": "^2.3.0",
     "typescript": "~5.9.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "minimatch@11": "^11.0.10"
+    }
   }
 }
